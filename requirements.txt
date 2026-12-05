@@ -1,0 +1,3 @@
+numpy
+cma
+opencv-python>=4.7

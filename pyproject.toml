@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "microbot-policies"
+version = "0.1.0"
+description = "Evolved glimpse and SCOPE vision policies for an ESP32-CAM robot"
+requires-python = ">=3.10"
+dependencies = ["numpy", "cma", "opencv-python>=4.7"]
+
+[project.optional-dependencies]
+dev = ["pytest", "scipy"]
+
+[project.scripts]
+microbot = "microbot.cli:main"
+
+[tool.setuptools]
+packages = ["microbot"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
