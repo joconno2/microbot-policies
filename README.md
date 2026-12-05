@@ -165,3 +165,7 @@ tests/
 - V. Mnih, N. Heess, A. Graves, K. Kavukcuoglu. Recurrent Models of Visual Attention. NeurIPS 2014. Where looking at a few chosen locations comes from.
 - Y. Tang, D. Nguyen, D. Ha. Neuroevolution of Self-Interpretable Agents. GECCO 2020. Small evolved policies that attend to parts of the picture.
 - N. Hansen. The CMA Evolution Strategy: A Tutorial. arXiv:1604.00772.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
